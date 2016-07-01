@@ -1,5 +1,4 @@
 **Purpose:**
-
 Get information about a specific claim.  
 
 **Query String Parameters**
