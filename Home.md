@@ -1,1 +1,1 @@
-Welcome to the ClaimsAPI wiki!
+The Claims Web API processes property & casualty insurance claims.  You can file a new claim, get information about an existing claim, manage your liabilities and payments, and keep track of notes and documentation.
