@@ -1,7 +1,7 @@
+**Purpose:**
 Get information about a specific claim.  
 
-**************Options**************
-
+**Query String Parameters**
 * IncludeAdjuster (true/false) - Include the adjuster assigned to the claim?
 * IncludeExaminer (true/false) - Include the examiner assigned to the claim?
 * IncludeLiabilities (true/false) - Include the liabilities for the claim?
